@@ -361,10 +361,10 @@
 
         default_layer {
             bindings = <
-&kp Q                  &kp W                &lt_qs_on 7 E            &lt_qs_on 5 R      &lt_qs_on 4 T                                              &kp Y                  &kp U              &kp I      &kp O          &lt_qs_on 4 P
-&kp A                  &kp S                &kp D                    &lt_qs_on 8 F      &kp G                                                      &kp H                  &lt_qs_on 8 J      &kp K      &kp L          &lt_qs_on 9 MINUS
-&mt_qs_on RC(Z) Z      &mt_qs_on RC(C) X    &mt_qs_on RC(X) C        &mt_qs_on RC(V) V  &mt_qs_on RC(Y) B                                          &kp N                  &kp M              &kp COMMA  &kp PERIOD     &lt_qs_on 8 SLASH
-&mt RIGHT_CONTROL ESC  &mt RIGHT_SHIFT TAB  &mt RIGHT_ALT RIGHT_GUI  &EN_to_L0          &mt_qs_on RIGHT_SHIFT SPACE  &mt_L1JP RIGHT_CONTROL 0      &lt_qs_on 7 BACKSPACE  &lt_qs_on 5 ENTER  &mo 10     &kp RIGHT_GUI  &mt_qs_on RIGHT_ALT BACKSLASH
+&kp Q                  &kp W                &lt_qs_on 7 E            &lt_qs_on 5 R         &lt_qs_on 4 T                                              &kp Y                  &kp U              &kp I      &kp O          &lt_qs_on 4 P
+&kp A                  &kp S                &kp D                    &lt_qs_on 8 F         &kp G                                                      &kp H                  &lt_qs_on 8 J      &kp K      &kp L          &lt_qs_on 9 MINUS
+&mt_qs_on RC(Z) Z      &mt_qs_on RC(C) X    &mt_qs_on RC(X) C        &mt_qs_on RC(V) V     &mt_qs_on RC(Y) B                                          &kp N                  &kp M              &kp COMMA  &kp PERIOD     &lt_qs_on 8 SLASH
+&mt RIGHT_CONTROL ESC  &mt RIGHT_SHIFT TAB  &mt RIGHT_ALT RIGHT_GUI  &mt_L0EN RIGHT_ALT 0  &mt_qs_on RIGHT_SHIFT SPACE  &mt_L1JP RIGHT_CONTROL 0      &lt_qs_on 7 BACKSPACE  &lt_qs_on 5 ENTER  &mo 10     &kp RIGHT_GUI  &mt_qs_on RIGHT_ALT BACKSLASH
             >;
 
             sensor-bindings = <&mouse_scrl_v>, <&rsr_trans>;
@@ -383,10 +383,10 @@
 
         default_not_ohnishi {
             bindings = <
-&kp Q                        &kp W                      &lt_qs_on 7 E                  &lt_qs_on 6 R      &lt_qs_on 4 T                                                   &kp Y                  &kp U              &kp I      &kp O          &lt_qs_on 4 P
-&kp A                        &kp S                      &kp D                          &lt_qs_on 8 F      &kp G                                                           &kp H                  &lt_qs_on 8 J      &kp K      &kp L          &lt_qs_on 9 MINUS
-&mt_qs_on RC(Z) Z            &mt_qs_on RC(C) X          &mt_qs_on RC(X) C              &mt_qs_on RC(V) V  &mt_qs_on RC(Y) B                                               &kp N                  &kp M              &kp COMMA  &kp PERIOD     &lt_qs_on 8 SLASH
-&mt_qs_on RIGHT_CONTROL ESC  &mt_qs_on RIGHT_SHIFT TAB  &mt_qs_on RIGHT_ALT RIGHT_GUI  &kp LANGUAGE_2     &mt_qs_on RIGHT_SHIFT SPACE  &mt_qs_on RIGHT_CONTROL LANG1      &lt_qs_on 7 BACKSPACE  &lt_qs_on 6 ENTER  &mo 10     &kp RIGHT_GUI  &mt_qs_on RIGHT_ALT BACKSLASH
+&kp Q                        &kp W                      &lt_qs_on 7 E                  &lt_qs_on 6 R                   &lt_qs_on 4 T                                                   &kp Y                  &kp U              &kp I      &kp O          &lt_qs_on 4 P
+&kp A                        &kp S                      &kp D                          &lt_qs_on 8 F                   &kp G                                                           &kp H                  &lt_qs_on 8 J      &kp K      &kp L          &lt_qs_on 9 MINUS
+&mt_qs_on RC(Z) Z            &mt_qs_on RC(C) X          &mt_qs_on RC(X) C              &mt_qs_on RC(V) V               &mt_qs_on RC(Y) B                                               &kp N                  &kp M              &kp COMMA  &kp PERIOD     &lt_qs_on 8 SLASH
+&mt_qs_on RIGHT_CONTROL ESC  &mt_qs_on RIGHT_SHIFT TAB  &mt_qs_on RIGHT_ALT RIGHT_GUI  &mt_qs_on RIGHT_ALT LANGUAGE_2  &mt_qs_on RIGHT_SHIFT SPACE  &mt_qs_on RIGHT_CONTROL LANG1      &lt_qs_on 7 BACKSPACE  &lt_qs_on 6 ENTER  &mo 10     &kp RIGHT_GUI  &mt_qs_on RIGHT_ALT BACKSLASH
             >;
 
             sensor-bindings = <&mouse_scrl_v>, <&rsr_trans>;
@@ -416,10 +416,10 @@
 
         num_func {
             bindings = <
-&kp F9  &kp F10  &kp F11  &kp F12      &kp RC(F)                                     &kp PLUS   &kp N7  &kp N8  &kp N9       &kp MINUS
-&kp F5  &kp F6   &kp F7   &kp F8       &kp RG(V)                                     &kp DOT    &kp N4  &kp N5  &kp N6       &kp N0
-&kp F1  &kp F2   &kp F3   &kp F4       &kp RS(RG(S))                                 &kp ASTRK  &kp N1  &kp N2  &kp N3       &kp FSLH
-&trans  &trans   &trans   &lng2_at_l0  &lng2_under_l0  &mt_L0EN RIGHT_CONTROL 0      &trans     &trans  &trans  &kp PERCENT  &kp EQUAL
+&kp F9  &kp F10  &kp F11  &kp F12         &kp RC(F)                                    &kp PLUS   &kp N7  &kp N8  &kp N9       &kp MINUS
+&kp F5  &kp F6   &kp F7   &kp F8          &kp RG(V)                                    &kp DOT    &kp N4  &kp N5  &kp N6       &kp N0
+&kp F1  &kp F2   &kp F3   &kp F4          &kp RS(RG(S))                                &kp ASTRK  &kp N1  &kp N2  &kp N3       &kp FSLH
+&trans  &trans   &trans   &lng2_under_l0  &lng2_at_l0    &mt_L0EN RIGHT_CONTROL 0      &trans     &trans  &trans  &kp PERCENT  &kp EQUAL
             >;
 
             sensor-bindings = <&mouse_scrl_h>, <&rsr_trans>;
@@ -427,10 +427,10 @@
 
         num_not_ohnishi {
             bindings = <
-&kp F9  &kp F10  &kp F11  &kp F12   &kp RC(F)                                        &kp PLUS   &kp N7  &kp N8  &kp N9       &kp MINUS
-&kp F5  &kp F6   &kp F7   &kp F8    &kp RG(V)                                        &kp DOT    &kp N4  &kp N5  &kp N6       &kp N0
-&kp F1  &kp F2   &kp F3   &kp F4    &kp RS(RG(S))                                    &kp ASTRK  &kp N1  &kp N2  &kp N3       &kp FSLH
-&trans  &trans   &trans   &lng2_at  &lng2_under    &mt RIGHT_CONTROL LANGUAGE_2      &trans     &trans  &trans  &kp PERCENT  &kp EQUAL
+&kp F9  &kp F10  &kp F11  &kp F12      &kp RC(F)                                        &kp PLUS   &kp N7  &kp N8  &kp N9       &kp MINUS
+&kp F5  &kp F6   &kp F7   &kp F8       &kp RG(V)                                        &kp DOT    &kp N4  &kp N5  &kp N6       &kp N0
+&kp F1  &kp F2   &kp F3   &kp F4       &kp RS(RG(S))                                    &kp ASTRK  &kp N1  &kp N2  &kp N3       &kp FSLH
+&trans  &trans   &trans   &lng2_under  &lng2_at       &mt RIGHT_CONTROL LANGUAGE_2      &trans     &trans  &trans  &kp PERCENT  &kp EQUAL
             >;
 
             sensor-bindings = <&mouse_scrl_h>, <&rsr_trans>;
@@ -449,10 +449,10 @@
 
         ctrl_office_scroll_hrz {
             bindings = <
-&kp RA(Q)  &kp RA(W)  &kp RA(E)  &kp RA(R)  &trans                         &trans      &kp HOME       &kp UP     &kp END    &trans
-&kp RA(A)  &kp RA(S)  &kp RA(D)  &kp RA(F)  &trans                         &kp RC(Z)   &kp LEFT       &kp DOWN   &kp RIGHT  &trans
-&kp RA(Z)  &kp RA(X)  &kp RA(C)  &kp RA(V)  &trans                         &kp RC(Y)   &kp RC(C)      &kp RC(X)  &kp RC(V)  &trans
-&trans     &trans     &trans     &kp ENTER  &kp BACKSPACE  &kp DELETE      &kp DELETE  &kp RIGHT_GUI  &trans     &trans     &trans
+&kp RA(Q)  &kp RA(W)  &kp RA(E)  &kp RA(R)  &kp DELETE                              &trans      &kp HOME       &kp UP     &kp END    &trans
+&kp RA(A)  &kp RA(S)  &kp RA(D)  &kp RA(F)  &kp BACKSPACE                           &kp RC(Z)   &kp LEFT       &kp DOWN   &kp RIGHT  &trans
+&kp RA(Z)  &kp RA(X)  &kp RA(C)  &kp RA(V)  &kp ENTER                               &kp RC(Y)   &kp RC(C)      &kp RC(X)  &kp RC(V)  &trans
+&trans     &trans     &trans     &trans     &kp RIGHT_SHIFT  &kp RIGHT_CONTROL      &kp DELETE  &kp RIGHT_GUI  &trans     &trans     &trans
             >;
 
             sensor-bindings = <&re_kp RC(Z) RC(Y)>;
@@ -460,10 +460,10 @@
 
         browse {
             bindings = <
-&trans  &trans  &trans  &trans            &trans              &kp RC(T)      &kp F15            &kp F16        &trans  &trans
-&trans  &trans  &trans  &trans            &trans              &kp RC(W)      &kp RS(RC(TAB))    &kp RC(TAB)    &kp F5  &trans
-&trans  &trans  &trans  &trans            &trans              &kp RS(RC(T))  &kp RA(LEFT)       &kp RA(RIGHT)  &trans  &trans
-&trans  &trans  &trans  &kp RC(RG(LEFT))  &trans  &trans      &kp RG(TAB)    &kp RC(RG(RIGHT))  &trans         &trans  &trans
+&trans  &trans  &trans             &trans                 &trans              &kp RC(T)      &kp F15            &kp F16        &trans  &trans
+&trans  &trans  &kp RS(RC(PG_UP))  &kp RS(RC(PAGE_DOWN))  &trans              &kp RC(W)      &kp RS(RC(TAB))    &kp RC(TAB)    &kp F5  &trans
+&trans  &trans  &trans             &trans                 &trans              &kp RS(RC(T))  &kp RA(LEFT)       &kp RA(RIGHT)  &trans  &trans
+&trans  &trans  &trans             &kp RC(RG(LEFT))       &trans  &trans      &kp RG(TAB)    &kp RC(RG(RIGHT))  &trans         &trans  &trans
             >;
 
             sensor-bindings = <&re_kp C_VOLUME_DOWN C_VOLUME_UP>;
